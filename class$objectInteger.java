@@ -1,4 +1,4 @@
-public class class$objectString {
+public class class$objectInteger {
     static class Greeting {
         int age;
 
