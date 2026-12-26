@@ -1,14 +1,14 @@
 public class class$objectInteger {
     static class Greeting {
-        int age;
+        String name = "ram";
 
         void display() {
-            System.out.println(age);
+            System.out.println(name);
         }
     }
 
     public static void main(String[] args) {
-        Greeting hisage = new Greeting();
-        hisage.display();
+        Greeting s1 = new Greeting();
+        s1.display();
     }
 }
