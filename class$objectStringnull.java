@@ -1,6 +1,6 @@
-public class class$objectInteger {
+public class class$objectStringnull {
     static class Greeting {
-        String name = "ram";
+        String name;
 
         void display() {
             System.out.println(name);
