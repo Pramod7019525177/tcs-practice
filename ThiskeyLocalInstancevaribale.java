@@ -4,14 +4,14 @@ public class ThiskeyLocalInstancevaribale {
 
         void display() {
             int age = 22; // local variable
-
-            System.out.println(this.age); // This keyword is used to refer to the current object
+            this.age = 22;
+            System.out.println(age + this.age); // This keyword is used to refer to the current object
             System.out.println();
         }
     }
 
     public static void main(String[] args) {
-        // Student s1 = new Student();
-        new Student().display();
+        Student s1 = new Student();
+        s1.display();
     }
 }
