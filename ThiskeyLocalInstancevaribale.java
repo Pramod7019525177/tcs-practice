@@ -11,7 +11,7 @@ public class ThiskeyLocalInstancevaribale {
     }
 
     public static void main(String[] args) {
-        Student s1 = new Student();
-        s1.display();
+        // Student s1 = new Student();
+        new Student().display();
     }
 }
