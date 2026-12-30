@@ -1,17 +1,16 @@
 public class ThiskeyLocalInstancevaribale {
     static class Student {
-        int age = 24; // instance variable
+        int age = 100; // instance variable
 
-        void display() {
-            int age = 22; // local variable
-            this.age = 22;
-            System.out.println(age + this.age); // This keyword is used to refer to the current object
+        void display(int age) {
+            // local variable
+            System.out.println(this.age + age); // This keyword is used to refer to the current object
             System.out.println();
         }
     }
 
     public static void main(String[] args) {
         Student s1 = new Student();
-        s1.display();
+        s1.display(50);
     }
 }
